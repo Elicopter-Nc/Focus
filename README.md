@@ -1,100 +1,72 @@
-# Focus 🎯
+# Focus
 
-> Application de productivité étudiante — Agenda, Pomodoro et Notes en un seul endroit.
+<div align="center">
+  <img src="public/logo_2.png" alt="Logo Focus" width="140">
 
-![Version](https://img.shields.io/badge/version-1.0.0-white) ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react) ![Electron](https://img.shields.io/badge/Electron-43-47848F?logo=electron) ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite)
+  <h3>Votre espace minimaliste pour organiser, travailler et prendre des notes.</h3>
 
-***
+  <p>
+    <a href="#-fonctionnalites">Fonctionnalités</a> ·
+    <a href="#-aperçu">Aperçu</a> ·
+    <a href="#-installation">Installation</a> ·
+    <a href="#-développement">Développement</a>
+  </p>
 
-## Présentation
+  ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+  ![Electron](https://img.shields.io/badge/Electron-43-47848F?logo=electron&logoColor=white)
+  ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
+</div>
 
-**Focus** est une application de productivité conçue pour les étudiants. Elle regroupe trois outils essentiels dans une interface sobre et minimaliste (noir & blanc) disponible en version **web** et **desktop** grâce à Electron.
+**Focus** rassemble trois outils indispensables dans une interface sombre, rapide et sans distraction :
 
-***
+- **Agenda** pour planifier les jours du mois ;
+- **Pomodoro** pour rester concentré ;
+- **Notes** pour écrire et organiser vos idées avec Markdown.
 
-## Aperçu
+Disponible comme application web ou application desktop grâce à Electron.
+
+---
+
+## ✨ Fonctionnalités
+
+| Agenda | Pomodoro | Notes |
+|:--|:--|:--|
+| Calendrier mensuel | Trois modes de session | Organisation par dossiers |
+| Rappels colorés | Compteur de pomodoros | Éditeur Markdown |
+| Récapitulatif mensuel | Statistiques de concentration | Aperçu en temps réel |
+| Sauvegarde locale | Fonds d’écran personnalisables | Guide Markdown intégré |
+
+---
+
+## 🖼️ Aperçu
 
 ### Agenda
 
-![Agenda](.github/assets/agenda_preview.png)
+![Aperçu de l’agenda](.github/assets/agenda_preview.png)
 
 ### Pomodoro
 
-![Pomodoro](.github/assets/pomodoro_preview.png)
-
-![Pomodoro with background](.github/assets/pomodoro_prievew2.png)
+<table>
+  <tr>
+    <td><img src=".github/assets/pomodoro_preview.png" alt="Pomodoro minimaliste"></td>
+    <td><img src=".github/assets/pomodoro_prievew2.png" alt="Pomodoro avec arrière-plan"></td>
+  </tr>
+</table>
 
 ### Notes
 
-![Notes](.github/assets/notes_preview.png)
+![Aperçu de l’éditeur Markdown](.github/assets/notes_preview.png)
 
-***
+---
 
-## Fonctionnalités
-
-#### 📅 Agenda
-
-* Calendrier mensuel avec navigation entre les mois
-
-* Ajout de rappels sur chaque jour
-
-* Couleur de bordure personnalisable par rappel (blanc, rouge, jaune, vert)
-
-* Récapitulatif des rappels du mois en bas de page
-
-* Persistance des données via `localStorage`
-
-#### 🍅 Pomodoro
-
-* Timer avec 3 modes : **Pomodoro** (25 min), **Short Break** (5 min), **Long Break** (15 min)
-
-* Boutons Démarrer / Pause / Reset
-
-* Statistiques : nombre de pomodoros complétés et temps total
-
-* Fond d'écran personnalisable parmi des images présélectionnées
-
-* Notification système à la fin de chaque session
-
-* Timer persistant entre les onglets
-
-#### 📝 Notes
-
-* Organisation par dossiers
-
-* Éditeur **Markdown** avec aperçu en temps réel
-
-* Basculement entre mode édition et mode preview
-
-* Guide Markdown intégré au démarrage
-
-* Persistance des données via `localStorage`
-
-***
-
-## Stack technique
-
-| Technologie    | Usage                               |
-| -------------- | ----------------------------------- |
-| React 19       | Interface utilisateur               |
-| Vite 8         | Bundler et serveur de développement |
-| Electron 43    | Application desktop cross-platform  |
-| react-markdown | Rendu Markdown dans les notes       |
-| localStorage   | Persistance des données             |
-
-***
-
-## Installation
+## 🚀 Installation
 
 ### Prérequis
 
-* [Node.js](https://nodejs.org/) v18 ou supérieur
+- [Node.js](https://nodejs.org/) **20.19+** ou **22.12+**
+- [Git](https://git-scm.com/)
 
-* Git
-
-***
-
-### 🐧 Linux
+### Linux
 
 ```bash
 git clone https://github.com/Elicopter-Nc/Focus.git
@@ -103,113 +75,89 @@ chmod +x install.sh
 ./install.sh
 ```
 
-Le script va automatiquement :
+Le script installe les dépendances, construit l’application, crée un raccourci sur le bureau et l’ajoute au menu des applications.
 
-* Installer les dépendances
-
-* Builder l'app
-
-* Créer un raccourci sur le bureau
-
-* Ajouter l'app au menu des applications
-
-***
-
-### 🪟 Windows
+### Windows
 
 ```bash
 git clone https://github.com/Elicopter-Nc/Focus.git
 cd Focus
-install.bat
 ```
 
-Le script va automatiquement :
+Puis double-cliquez sur `install.bat`.
 
-* Installer les dépendances
+Le script installe les dépendances, construit l’application Windows et crée un raccourci sur le bureau.
 
-* Builder l'app
+---
 
-* Créer un raccourci sur le bureau
+## 🛠️ Développement
 
-> Double-clique sur `install.bat` ou lance le depuis le terminal.
-
-***
-
-## Lancer en mode développement
-
-### Version web
+### Application web
 
 ```bash
+npm install
 npm run dev
 ```
 
-Ouvre <http://localhost:5173> dans ton navigateur.
+Ouvrez ensuite [http://localhost:5173](http://localhost:5173).
 
-### Version desktop
+### Application desktop
 
 ```bash
+npm install
 npm run electron:dev
 ```
 
-***
+### Construire l’application
 
-## Structure du projet
-
+```bash
+npm run build
 ```
+
+---
+
+## 📦 Stack technique
+
+| Technologie | Rôle |
+|---|---|
+| [React 19](https://react.dev/) | Interfaces et composants |
+| [Vite 8](https://vite.dev/) | Développement et compilation |
+| [Electron 43](https://www.electronjs.org/) | Application desktop |
+| [react-markdown](https://github.com/remarkjs/react-markdown) | Rendu Markdown |
+| `localStorage` | Sauvegarde locale des données |
+
+---
+
+## 🗂️ Structure du projet
+
+```text
 Focus/
-├── .github/
-│   └── assets/            ← Screenshots du README
-├── public/
-│   ├── backgrounds/       ← Images de fond du Pomodoro
-│   └── logo_1.png         ← Logo de l'app
+├── .github/assets/       # Captures utilisées dans le README
+├── public/               # Logos et arrière-plans
 ├── src/
-│   ├── App.jsx            ← Composant racine + logique Pomodoro
-│   ├── Agenda.jsx         ← Onglet Agenda
-│   ├── Agenda.css
-│   ├── Pomodoro.jsx       ← Onglet Pomodoro
-│   ├── Pomodoro.css
-│   ├── Notes.jsx          ← Onglet Notes
-│   ├── Notes.css
-│   ├── markdownGuide.js   ← Guide Markdown intégré
-│   └── index.css          ← Styles globaux
-├── electron.cjs           ← Point d'entrée Electron
-├── install.sh             ← Script d'installation Linux
-├── install.bat            ← Script d'installation Windows
-├── package.json
-└── vite.config.js
+│   ├── Agenda.jsx        # Calendrier et rappels
+│   ├── Pomodoro.jsx      # Minuteur et statistiques
+│   ├── Notes.jsx         # Dossiers et éditeur Markdown
+│   ├── App.jsx           # Navigation principale
+│   └── index.css         # Styles globaux
+├── electron.cjs          # Point d’entrée Electron
+├── install.sh            # Installation Linux
+├── install.bat           # Installation Windows
+└── package.json
 ```
 
-***
+---
 
-## Utilisation
+## 🎯 Utilisation rapide
 
-### Agenda
+1. **Agenda** — ajoutez un rappel depuis un jour du calendrier et choisissez sa couleur.
+2. **Pomodoro** — sélectionnez **Pomodoro**, **Short Break** ou **Long Break**, puis démarrez le minuteur.
+3. **Notes** — créez un dossier, ajoutez une note et rédigez en Markdown.
 
-1. Navigue entre les mois avec les flèches `←` `→`
-2. Clique sur un jour pour ajouter un rappel
-3. Choisis une couleur avec le bouton **Couleur**
-4. Clique sur **Sauvegarder** — le rappel apparaît dans le récapitulatif en bas
+---
 
-### Pomodoro
+<div align="center">
 
-1. Choisis un mode : **Pomodoro**, **Short Break** ou **Long Break**
-2. Clique sur **Démarrer**
-3. Une notification apparaît à la fin de chaque session
-4. Change le fond d'écran avec le bouton **Fond** en bas à droite
+Conçu pour rendre les sessions de travail plus claires et plus calmes.
 
-### Notes
-
-1. Clique sur `+` dans la sidebar pour créer un dossier
-2. Survole un dossier et clique sur `+` pour créer une note
-3. Écris en **Markdown** dans l'éditeur
-4. Bascule entre **Éditer** et **Preview** en haut à droite
-
-***
-
-## Licence
-
-MIT — libre d'utilisation et de modification.
-
-***
-
-*Projet réalisé dans le cadre d'un apprentissage personnel de React et Electron*
+</div>
